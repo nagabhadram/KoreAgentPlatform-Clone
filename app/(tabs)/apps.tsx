@@ -1,10 +1,11 @@
 import { View, Text, Button, FlatList } from 'react-native';
 import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { useContext } from 'react';
+import { AppContext } from '../../context/AppContext';
 
 export default function AppsScreen() {
   const router = useRouter();
-  const [apps, setApps] = useState([]);
+  const { apps } = useContext(AppContext);
 
   return (
     <View style={{ flex: 1, padding: 20 }}>
